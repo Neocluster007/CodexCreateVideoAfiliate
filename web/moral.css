@@ -1,0 +1,24 @@
+.moral-gallery { margin-bottom: 18px; }
+.drama-poster { background: #2e2030; border-radius: 16px; overflow: hidden; }
+.drama-poster img { display:block; width:100%; }
+.drama-poster > div, .drama-clock { display:grid; grid-template-columns: repeat(3,minmax(0,1fr)); text-align:center; }
+.drama-poster > div { color:#fff6eb; font-size:13px; padding:12px 0 14px; position:relative; }
+.drama-poster b,.drama-clock b { display:block; font-size:12px; font-variant-numeric:tabular-nums; }
+.drama-poster b {color:#ffcc94;}
+.drama-form,.drama-book,.drama-scene {display:grid; gap:14px; min-width:0; overflow-wrap:anywhere;}
+.drama-clock { padding:12px 6px; border-radius:12px; background:#f3f1ff; font-size:13px; color:#382b65; }
+.drama-clock span+span {border-left:1px solid #dcd5ff;}
+.drama-clock b {color:#6550ce;}
+.drama-options {padding:12px 14px; border:1px solid #e0e3f1; border-radius:11px;}
+.drama-options label { margin:13px 0 8px; }
+.drama-options summary {cursor:pointer; font-weight:600; color:#5237bb;}
+.drama-options .row {align-items:start; gap:12px; margin-top:8px; flex-wrap:wrap;}
+.drama-options .row b {text-align:left; font-weight:500;}
+.drama-book h2,.drama-book h3,.drama-scene p {margin:0;}
+.drama-book h3 {font-size:16px;}
+.drama-book > h3 {margin-top:12px;}
+.drama-book > div:first-child small,.drama-scene > small {color:#6046b8; font-weight:600;}
+.drama-scene {border-top:1px solid #e1e4f1; padding-top:18px; gap:9px;}
+.drama-prompt textarea {font-size:13px; line-height:1.6; overflow-wrap:anywhere; margin-top:8px;}
+.drama-prompt .sectiontitle {margin-bottom:0;}
+@media(max-width:620px){.drama-clock,.drama-poster > div{font-size:12px;}.drama-form .actions button{flex:1 1 100%;}}

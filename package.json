@@ -1,0 +1,12 @@
+{
+  "name": "ai-content-factory-browser",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/noto-sans-thai": "5.3.1",
+    "@playwright/mcp": "0.0.87",
+    "playwright": "1.66.0-alpha-2026-12-10",
+    "three": "0.180.0"
+  }
+}

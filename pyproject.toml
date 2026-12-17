@@ -1,0 +1,7 @@
+[tool.ruff]
+target-version = "py310"
+line-length = 105
+extend-exclude = ["data", ".venv-win", ".venv-linux"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "SIM", "C4", "PLW1510", "LOG", "FURB"]

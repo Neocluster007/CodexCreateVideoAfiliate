@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="icon" href="data:," />
+    <title>AI Content Factory</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <script defer src="/static/edit-queue.js"></script>
+    <script defer src="/static/render-options.js"></script>
+    <script defer src="/static/job-view.js"></script>
+    <link rel="stylesheet" href="/static/studio.css" />
+    <script defer src="/static/workspace.js"></script>
+    <script defer src="/static/uploads.js"></script>
+    <link rel="stylesheet" href="/static/schedule.css" />
+    <script defer src="/static/youtube-rule.js"></script>
+    <script defer src="/static/schedule.js"></script>
+    <link rel="stylesheet" href="/static/navigation.css" />
+    <script defer src="/static/affiliate.js"></script>
+    <link rel="stylesheet" href="/static/transfer.css" />
+    <script defer src="/static/transfer.js"></script>
+    <link rel="stylesheet" href="/static/publications.css" />
+    <script defer src="/static/publications.js"></script>
+    <link rel="stylesheet" href="/static/analytics.css" />
+    <script defer src="/static/analytics.js"></script>
+    <link rel="stylesheet" href="/static/series.css" />
+    <script defer src="/static/shop-frame.js"></script>
+    <script defer src="/static/series-tools.js"></script>
+    <link rel="stylesheet" href="/static/moral.css" />
+    <script defer src="/static/moral.js"></script>
+    <script defer src="/static/series.js"></script>
+    <script defer src="/static/users.js"></script>
+    <link rel="stylesheet" href="/static/users.css" />
+    <script defer src="/static/app.js"></script>
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <svg width="35" height="35" viewBox="0 0 40 40">
+          <rect width="40" height="40" rx="12" fill="#7055ed" />
+          <path
+            d="M11 11h17M11 29h12M12 16v8m6-9 9 5-9 5z"
+            fill="none"
+            stroke="white"
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          /></svg
+        ><span>Content Factory<small>AI VIDEO STUDIO</small></span>
+      </div>
+      <button data-go="new" class="primary" id="add">
+        ＋ &nbsp; นำเข้าไฟล์
+      </button>
+      <nav id="nav" aria-label="เมนูหลัก"></nav>
+      <div class="asidebottom" id="runtime"></div>
+    </aside>
+    <main>
+      <article>
+        <div id="banner"></div>
+        <section id="page">กำลังโหลด…</section>
+      </article>
+    </main>
+    <dialog id="dialog" aria-labelledby="dt">
+      <div class="sectiontitle">
+        <h2 id="dt"></h2>
+        <button id="dismiss" aria-label="ปิด">×</button>
+      </div>
+      <div id="modal"></div>
+    </dialog>
+    <div role="status" id="toast" hidden></div>
+  </body>
+</html>

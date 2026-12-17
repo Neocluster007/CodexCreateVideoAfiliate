@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="same-origin" />
+    <link rel="icon" href="data:," />
+    <title>เข้าสู่ระบบ · Content Factory</title>
+    <link rel="stylesheet" href="/static/signin.css" />
+    <script defer src="/static/signin.js?v=2"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="12" fill="#7055ed" />
+          <path
+            d="M11 11h17M11 29h12M12 16v8m6-9 9 5-9 5z"
+            fill="none"
+            stroke="white"
+            stroke-width="3"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        Content Factory
+      </header>
+      <h1>เข้าสู่ระบบ</h1>
+      <p>ใช้บัญชี Content Factory เพื่อเปิดพื้นที่ทำงาน</p>
+      <form method="post">
+        <label for="username">ชื่อผู้ใช้</label>
+        <div class="field">
+          <input id="username" name="username" autocomplete="username" maxlength="40"
+                 autocapitalize="off" spellcheck="false" required autofocus />
+        </div>
+        <label for="pass">รหัสผ่าน</label>
+        <div class="field">
+          <input
+            id="pass" name="password"
+            type="password"
+            autocomplete="current-password"
+            maxlength="128"
+            autocapitalize="off"
+            spellcheck="false"
+            required
+          />
+          <button type="button" id="reveal" aria-controls="pass">แสดง</button>
+        </div>
+        <p role="alert" hidden></p>
+        <button type="submit">เข้าสู่ระบบ</button>
+      </form>
+      <section>หากลืมรหัสผ่าน ให้ติดต่อผู้ดูแลเพื่อรีเซ็ตรหัสผ่านในเมนูจัดการผู้ใช้</section>
+      <noscript>กรุณาเปิด JavaScript เพื่อเข้าสู่ระบบ</noscript>
+    </main>
+  </body>
+</html>

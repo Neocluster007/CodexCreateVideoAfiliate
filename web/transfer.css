@@ -1,0 +1,119 @@
+.move-page .panel {
+  padding: 22px 25px;
+}
+.move-page .sectiontitle {
+  margin-bottom: 12px;
+}
+.move-counts {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  padding: 8px 0 17px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 15px;
+  gap: 12px;
+}
+.move-counts strong {
+  display: block;
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+.move-counts > div:first-child strong {
+  color: var(--primary);
+}
+.move-field,
+.move-actions,
+.move-tabs {
+  display: flex;
+  align-items: end;
+  gap: 10px;
+  margin: 16px 0;
+  flex-wrap: wrap;
+}
+.move-field label {
+  width: min(260px, 100%);
+  margin: 0;
+}
+.move-field select {
+  margin-bottom: 0;
+}
+.move-page p,
+.move-help li {
+  line-height: 1.75;
+  font-size: 14px;
+}
+.move-help details {
+  border-top: 1px solid var(--line);
+  padding: 13px 0;
+}
+.move-help details:last-child {
+  padding-bottom: 0;
+}
+.move-help a {
+  color: var(--primary);
+  font-weight: 500;
+  text-decoration: none;
+}
+.move-help summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+.move-help code {
+  overflow-wrap: anywhere;
+}
+.move-help ol {
+  padding-left: 22px;
+  margin: 8px 0;
+  color: var(--dim);
+}
+.move-note {
+  margin: 14px 0;
+  padding: 14px;
+  background: var(--light);
+  border-radius: 10px;
+  color: #443480;
+}
+#move-command {
+  display: block;
+  background: #202039;
+  color: #fafaff;
+  font: 13px/1.65 monospace;
+  word-break: break-all;
+  padding: 15px;
+  min-height: 112px;
+  resize: vertical;
+}
+.move-page progress {
+  width: 100%;
+  accent-color: var(--primary);
+}
+#runtime a {
+  color: #eee6ff;
+}
+@media (max-width: 1000px) {
+  .move-counts {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 620px) {
+  .move-page .panel {
+    padding: 17px;
+  }
+  .move-counts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .move-counts > div:first-child {
+    grid-column: 1/-1;
+  }
+  .move-tabs button {
+    font-size: 12px;
+    padding: 8px;
+  }
+  .move-field label,
+  .move-field button {
+    width: 100%;
+  }
+  .move-help summary {
+    line-height: 1.7;
+  }
+}

@@ -1,0 +1,9 @@
+fastapi>=0.128,<1
+uvicorn>=0.42,<1
+jsonschema>=4.26,<5
+python-multipart>=0.0.22,<1
+defusedxml>=0.7.1,<1
+yt-dlp[default]==2026.12.12; python_version >= "3.11"
+edge-tts==7.4.2
+numpy>=2.0,<3
+Pillow>=11,<14

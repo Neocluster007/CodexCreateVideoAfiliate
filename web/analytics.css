@@ -1,0 +1,313 @@
+.ia-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  font-variant-numeric: tabular-nums;
+}
+.ia-page .panel {
+  margin: 0;
+}
+.ia-page :is(p, small, .ia-head, .ia-data span, .ia-stats span) {
+  color: var(--dim);
+}
+.ia-page p {
+  margin: 6px 0 0;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.ia-page small {
+  display: block;
+  font-size: 12px;
+}
+.ia-toolbar,
+.ia-toolbar label,
+.ia-summary h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+.ia-toolbar {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.ia-toolbar label {
+  max-width: 100%;
+  min-width: 0;
+}
+.ia-toolbar svg {
+  flex: none;
+  width: 23px;
+  height: 23px;
+}
+.ia-page select {
+  width: auto;
+  min-width: 0;
+  max-width: 100%;
+  padding: 8px 10px;
+  background-color: white;
+}
+.ia-toolbar select {
+  font-weight: 600;
+  max-width: min(360px, calc(100% - 34px));
+}
+.ia-progress {
+  padding: 14px 20px;
+  background: var(--light);
+  border-radius: 12px;
+  color: var(--primary);
+}
+.ia-page progress {
+  display: block;
+  height: 6px;
+  border: 0;
+  border-radius: 8px;
+  background: #e9ecf4;
+  margin: 6px 0;
+  width: 100%;
+  overflow: hidden;
+  accent-color: var(--primary);
+}
+.ia-page progress::-webkit-progress-bar {
+  background: #e9ecf4;
+}
+.ia-page progress::-webkit-progress-value {
+  background: var(--primary);
+  border-radius: 8px;
+}
+.ia-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 19px 0;
+}
+.ia-stats > div {
+  padding: 0 22px;
+}
+.ia-stats > div + div {
+  border-left: 1px solid var(--line);
+}
+.ia-stats strong {
+  display: block;
+  font-size: 27px;
+  letter-spacing: -0.7px;
+  font-weight: 670;
+  line-height: 1.5;
+}
+.ia-stats > div:nth-child(3) strong {
+  color: var(--green);
+}
+.ia-summary h2 svg {
+  color: var(--primary);
+}
+.ia-page .sectiontitle {
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+.ia-summary p,
+.ia-advice p {
+  color: var(--ink);
+}
+.ia-test,
+.ia-advice {
+  background: #f6f5ff;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-top: 14px;
+}
+.ia-test b,
+.ia-advice h3 {
+  color: #5038be;
+  font-size: 14px;
+}
+.ia-test p,
+.ia-advice p {
+  margin: 2px 0 0;
+}
+.ia-advice h3 {
+  margin: 0;
+}
+.ia-advice p + h3 {
+  margin-top: 10px;
+}
+.ia-head,
+.ia-row > summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 105px 128px 82px 18px;
+  align-items: center;
+  gap: 18px;
+  padding: 15px 12px;
+}
+.ia-head {
+  margin-top: 15px;
+  background: #f6f7fb;
+  font-size: 12px;
+  padding-block: 9px;
+}
+.ia-row {
+  border-bottom: 1px solid var(--line);
+}
+.ia-row:last-of-type {
+  border-bottom: 0;
+}
+.ia-row > summary {
+  list-style: none;
+  cursor: pointer;
+  position: relative;
+}
+.ia-row > summary::-webkit-details-marker {
+  display: none;
+}
+.ia-row > summary:hover,
+.ia-row[open] > summary {
+  background: #fafaff;
+}
+.ia-row > summary > svg {
+  color: var(--dim);
+}
+.ia-row[open] > summary > svg {
+  transform: rotate(180deg);
+  color: var(--primary);
+}
+.ia-title {
+  overflow-wrap: anywhere;
+}
+.ia-title small {
+  margin-top: 4px;
+}
+.ia-cell > small:first-child {
+  display: none;
+}
+.ia-cell b,
+.ia-data b,
+.ia-title strong {
+  font-weight: 620;
+}
+.ia-cell progress {
+  max-width: 95px;
+  accent-color: var(--green);
+}
+.ia-cell progress::-webkit-progress-value {
+  background: var(--green);
+}
+.ia-detail {
+  padding: 15px 12px 20px;
+}
+.ia-data {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  font-size: 13px;
+}
+.ia-data b {
+  display: block;
+  color: var(--ink);
+  font-size: 16px;
+}
+.ia-detail .actions,
+.ia-table > .actions {
+  margin-top: 16px;
+  gap: 18px;
+}
+.ia-detail small {
+  margin-left: auto;
+}
+.ia-guide summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.ia-guide a {
+  display: inline-block;
+  margin-top: 10px;
+}
+@media (max-width: 1000px) {
+  .ia-head,
+  .ia-row > summary {
+    grid-template-columns: minmax(0, 1fr) 83px 82px 65px 16px;
+    gap: 10px;
+  }
+  .ia-stats > div {
+    padding: 0 14px;
+  }
+}
+@media (max-width: 680px) {
+  .ia-stats,
+  .ia-data {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 16px;
+  }
+  .ia-stats > div:nth-child(3) {
+    border: 0;
+  }
+  .ia-stats strong {
+    font-size: 23px;
+  }
+  .ia-stats span {
+    font-size: 13px;
+  }
+  .ia-head {
+    display: none;
+  }
+  .ia-row > summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 16px 0;
+  }
+  .ia-title {
+    grid-column: 1/-1;
+    padding-right: 24px;
+  }
+  .ia-cell > small:first-child {
+    display: block;
+  }
+  .ia-row > summary > svg {
+    position: absolute;
+    right: 1px;
+    top: 20px;
+  }
+  .ia-detail {
+    padding: 6px 0 16px;
+  }
+  .ia-detail small {
+    margin-left: 0;
+  }
+  .ia-detail .actions {
+    gap: 10px;
+  }
+  .ia-test,
+  .ia-advice {
+    padding: 12px;
+  }
+}
+.ia-focus {
+  margin-top: 17px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--dim);
+  font-size: 13px;
+}
+.ia-focus button {
+  color: var(--ink);
+  font-weight: 600;
+}
+.ia-focus svg {
+  color: var(--primary);
+}
+.ia-row {
+  scroll-margin-top: 16px;
+}
+.ia-row > summary {
+  color: var(--ink);
+  font-size: 14px;
+}
+.ia-cell.ia-swipe progress {
+  accent-color: #bf6e0b;
+}
+.ia-cell.ia-swipe progress::-webkit-progress-value {
+  background: #bf6e0b;
+}
+@media (max-width: 580px) {
+  .ia-focus span {
+    width: 100%;
+  }
+}
